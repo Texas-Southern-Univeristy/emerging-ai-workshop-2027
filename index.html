@@ -27,40 +27,7 @@ section.content{padding:100px 0}.section-kicker{font-size:.73rem;color:#8d3b4d;l
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-photo,.hero-glow{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none;transition:none}.btn,.speaker,.objective{transition:none}.btn:hover,.speaker:hover,.objective:hover{transform:none}.slide-dot{transition:none}}
 @media print{body{background:#fff;color:#000}.site-header,.hero,.event-bar,#overview,.institutions,#speakers,#committee,#venue,.footer,.program-tools,.progress,.skip{display:none!important}#program{padding:0!important;background:#fff}.wrap{width:100%}.program-row[hidden]{display:grid!important}.program-table{box-shadow:none;border:1px solid #ccc}.program-head{display:grid!important;background:#eee;color:#222}.program-row{break-inside:avoid}.section-heading{margin-bottom:15px}.program-row,.program-head{grid-template-columns:150px 1fr 1fr}.program-disclaimer{color:#444}.js .reveal{opacity:1!important;transform:none!important}.section-kicker{color:#555}.program-section h2{font-size:30px}.session-note{color:#222}}
 
-.sponsor-card {
-    background: #ffffff;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    padding: 30px;
-    text-align: center;
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
 
-.sponsor-card:hover {
-    transform: translateY(-8px);
-    box-shadow: var(--shadow);
-}
-
-.sponsor-logo {
-    width: 120px;
-    height: 110px;
-    object-fit: contain;
-    margin: 0 auto 20px;
-    transition: transform 0.4s ease;
-}
-
-.sponsor-card:hover .sponsor-logo {
-    transform: scale(1.1);
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .sponsor-card, .sponsor-logo {
-        transition: none;
-    }
-    .sponsor-card:hover, .sponsor-card:hover .sponsor-logo {
-        transform: none;
-    }
-}
 </style>
 </head>
 <body>
@@ -133,44 +100,7 @@ section.content{padding:100px 0}.section-kicker{font-size:.73rem;color:#8d3b4d;l
   </div>
 </section>
 
-<!-- Sponsors and Funding Support -->
-<section class="content" id="sponsors">
-  <div class="wrap">
 
-    <div class="section-heading reveal">
-      <div>
-        <div class="section-kicker">Research Support</div>
-        <h2>Sponsors and Funding Support</h2>
-      </div>
-    </div>
-
-    <div class="speakers-grid">
-
-      <!-- NASA -->
-      <article class="sponsor-card reveal">
-        <img src="nasa-logo.png"
-             alt="NASA Logo"
-             class="sponsor-logo">
-
-        <h3>NASA</h3>
-        <p>National Aeronautics and Space Administration</p>
-        <p>Award No. [Award Number]</p>
-      </article>
-
-      <!-- NSF -->
-      <article class="sponsor-card reveal delay">
-        <img src="nsf-logo.png"
-             alt="NSF Logo"
-             class="sponsor-logo">
-
-        <h3>NSF</h3>
-        <p>National Science Foundation</p>
-        <p>Award Nos. [Award Numbers]</p>
-      </article>
-
-    </div>
-  </div>
-</section>
 
 
   

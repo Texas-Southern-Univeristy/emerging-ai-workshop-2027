@@ -26,6 +26,41 @@ section.content{padding:100px 0}.section-kicker{font-size:.73rem;color:#8d3b4d;l
 @media(max-width:600px){.wrap{width:calc(100% - 32px)}.brand-mark{width:43px;height:43px;font-size:19px}.brand-copy strong{font-size:.95rem}.brand-copy span{font-size:.61rem}.header-inner{gap:9px}.hero{min-height:650px}.hero-copy{max-width:100%}.hero h1{font-size:clamp(2.7rem,11vw,4.15rem);line-height:1.04;letter-spacing:-.05em}.hero-tagline{font-size:.98rem;margin-top:20px}.hero-meta{gap:8px 18px;flex-direction:column;align-items:start;margin-top:21px;font-size:.9rem}.hero-actions{gap:9px;margin-top:25px}.btn{padding:11px 16px;font-size:.82rem;min-height:44px}.hero-content{padding-block:65px 100px}.eyebrow{font-size:.67rem;letter-spacing:.12em;margin-bottom:18px}.hero-photo.one{background-position:63% center}.hero-photo.two{background-position:60% center}.hero-overlay{background:linear-gradient(90deg,rgba(32,7,18,.95),rgba(44,12,28,.78) 65%,rgba(33,10,23,.55)),linear-gradient(0deg,#2109167d,transparent 55%)}.media-controls{bottom:21px;right:16px}.bar-inner{padding:24px 0;gap:19px}.bar-host strong{font-size:.92rem}.bar-host p{font-size:.75rem}.countdown{gap:12px;flex-wrap:wrap}.countdown-label{font-size:.74rem;flex-basis:100%}.count-list{gap:10px}.count-block{min-width:51px}.count-block strong{font-size:1.8rem}.count-block span{font-size:.58rem}.section-heading{display:block;margin-bottom:26px}.section-kicker{font-size:.68rem}.section-heading .speaker-status{display:inline-block;margin-top:15px}.about-grid{gap:25px}section.content{padding:57px 0}.about-copy p,.section-lead{font-size:.96rem}.photo-card{padding:0 8px 8px 0}.photo-card figcaption{left:10px;right:18px;bottom:20px;padding:10px;font-size:.73rem}.photo-card figcaption strong{font-size:.84rem}.objective:last-child{grid-column:auto}.objective-grid{grid-template-columns:1fr;gap:11px;margin-top:27px}.objective{min-height:0;padding:20px}.institutions{padding:30px 0}.institution{min-height:0;padding:10px 0 10px 10px}.institution-abbr{font-size:1.35rem}.institution-name{font-size:.75rem}.institutions-grid{gap:14px}.speaker{display:flex;flex-direction:column;gap:17px;padding:23px}.monogram{width:74px;height:74px;font-size:1.8rem}.speaker h3{font-size:1.5rem}.program-tools{align-items:flex-start;flex-direction:column}.filter{padding:9px 13px}.program-head{display:none}.program-row{display:grid;grid-template-columns:1fr;gap:5px;padding:17px 18px}.program-row.special{padding-left:15px}.program-row time{font-size:.79rem}.session-title{font-size:.96rem}.session-note{font-size:.84rem}.program-disclaimer{font-size:.82rem}.committee-grid{grid-template-columns:1fr;gap:13px}.committee-card:first-child{grid-column:auto}.committee-card{padding:21px}.venue-section{padding:55px 0}.venue-info{padding:20px}.footer{padding:34px 0 20px}.footer-grid{grid-template-columns:1fr;gap:26px}.footer-grid>div:first-child{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-photo,.hero-glow{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none;transition:none}.btn,.speaker,.objective{transition:none}.btn:hover,.speaker:hover,.objective:hover{transform:none}.slide-dot{transition:none}}
 @media print{body{background:#fff;color:#000}.site-header,.hero,.event-bar,#overview,.institutions,#speakers,#committee,#venue,.footer,.program-tools,.progress,.skip{display:none!important}#program{padding:0!important;background:#fff}.wrap{width:100%}.program-row[hidden]{display:grid!important}.program-table{box-shadow:none;border:1px solid #ccc}.program-head{display:grid!important;background:#eee;color:#222}.program-row{break-inside:avoid}.section-heading{margin-bottom:15px}.program-row,.program-head{grid-template-columns:150px 1fr 1fr}.program-disclaimer{color:#444}.js .reveal{opacity:1!important;transform:none!important}.section-kicker{color:#555}.program-section h2{font-size:30px}.session-note{color:#222}}
+
+.sponsor-card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.sponsor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.sponsor-logo {
+    width: 120px;
+    height: 110px;
+    object-fit: contain;
+    margin: 0 auto 20px;
+    transition: transform 0.4s ease;
+}
+
+.sponsor-card:hover .sponsor-logo {
+    transform: scale(1.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sponsor-card, .sponsor-logo {
+        transition: none;
+    }
+    .sponsor-card:hover, .sponsor-card:hover .sponsor-logo {
+        transform: none;
+    }
+}
 </style>
 </head>
 <body>
@@ -97,6 +132,50 @@ section.content{padding:100px 0}.section-kicker{font-size:.73rem;color:#8d3b4d;l
     </div>
   </div>
 </section>
+
+<!-- Sponsors and Funding Support -->
+<section class="content" id="sponsors">
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-kicker">Research Support</div>
+        <h2>Sponsors and Funding Support</h2>
+      </div>
+    </div>
+
+    <div class="speakers-grid">
+
+      <!-- NASA -->
+      <article class="sponsor-card reveal">
+        <img src="nasa-logo.png"
+             alt="NASA Logo"
+             class="sponsor-logo">
+
+        <h3>NASA</h3>
+        <p>National Aeronautics and Space Administration</p>
+        <p>Award No. [Award Number]</p>
+      </article>
+
+      <!-- NSF -->
+      <article class="sponsor-card reveal delay">
+        <img src="nsf-logo.png"
+             alt="NSF Logo"
+             class="sponsor-logo">
+
+        <h3>NSF</h3>
+        <p>National Science Foundation</p>
+        <p>Award Nos. [Award Numbers]</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+  
+
+  
 <section class="content" id="speakers">
   <div class="wrap">
     <div class="section-heading reveal"><div><div class="section-kicker">Invited research talks</div><h2>Invited speakers</h2><p class="section-lead">Hear from researchers working across artificial intelligence and its applications.</p></div><span class="speaker-status">Speaker program subject to confirmation</span></div>
